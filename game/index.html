@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRAND BAZAAR BRAWL — 2-Player Fighting Game · Night Bazaar Cup, Port Zafira</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #160d24; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #241534; }
+  #note { color: #9d8fb5; font: 12px Arial, sans-serif; text-align: center; padding: 6px 0 0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800" aria-label="Grand Bazaar Brawl — two-player fighting game"></canvas>
+  <div id="note">GRAND BAZAAR BRAWL · P1: A/D move, W jump, S block, F/G/H attacks · P2: arrows + , . / · 1/2/3 modes · M sound</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
